@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>晨报 · 2026-12-04</title>
+<meta name="description" content="每日晨报 · 2026-12-04：入选 3 条精选，附相关度评分与内容摘要。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://jason-93.github.io/DBA_Daily/2026-12-04.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DBA Daily">
+<meta property="og:title" content="晨报 · 2026-12-04">
+<meta property="og:description" content="每日晨报 · 2026-12-04：入选 3 条精选，附相关度评分与内容摘要。">
+<meta property="og:url" content="https://jason-93.github.io/DBA_Daily/2026-12-04.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="晨报 · 2026-12-04">
+<meta name="twitter:description" content="每日晨报 · 2026-12-04：入选 3 条精选，附相关度评分与内容摘要。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "晨报 · 2026-12-04",
+  "description": "每日晨报 · 2026-12-04：入选 3 条精选，附相关度评分与内容摘要。",
+  "url": "https://jason-93.github.io/DBA_Daily/2026-12-04.html",
+  "datePublished": "2026-12-04",
+  "inLanguage": "zh-CN",
+  "author": { "@type": "Organization", "name": "DBA Daily" }
+}
+</script>
+<style>
+:root { --bg:#0f1115; --card:#1a1e26; --text:#e8eaf0; --dim:#9aa3b2;
+          --accent:#6ea8fe; --tech:#4cc38a; --phil:#c792ea; --news:#f78c6c; --sci:#82aaff; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:-apple-system,"PingFang SC","Helvetica Neue",sans-serif;
+         line-height:1.7; padding:16px; max-width:720px; margin:0 auto; }
+  header { padding:18px 4px 10px; }
+  h1 { font-size:22px; } h1 small { font-size:13px; color:var(--dim); font-weight:normal; }
+  .meta { color:var(--dim); font-size:12.5px; margin-top:6px; }
+  nav { background:var(--card); border-radius:12px; padding:12px 16px; margin:14px 0 20px; font-size:14px; }
+  nav a { color:var(--accent); text-decoration:none; margin-right:16px; }
+  nav a.home { color:var(--text); font-weight:600; }
+  h2 { font-size:16px; margin:26px 4px 12px; padding-left:10px; border-left:3px solid var(--accent); }
+  h2.tech { border-color:var(--tech); } h2.phil { border-color:var(--phil); }
+  h2.news { border-color:var(--news); } h2.sci { border-color:var(--sci); }
+  .card { background:var(--card); border-radius:12px; padding:16px 18px; margin-bottom:12px; }
+  .card h3 { font-size:15.5px; line-height:1.5; }
+  .card h3 a { color:var(--text); text-decoration:none; }
+  .card h3 a:hover { color:var(--accent); text-decoration:underline; }
+  .orig { color:var(--dim); font-size:12.5px; font-style:italic; margin-top:2px; }
+  .tags { margin:8px 0; font-size:12px; color:var(--dim); }
+  .score { color:#ffd479; font-weight:600; }
+  .abstract { font-size:13px; margin:6px 0 2px; color:#c9cfda; }
+  .abstract b { color:var(--accent); }
+  .action { font-size:13px; margin:2px 0 2px; color:#c9cfda; }
+  .action b { color:#7ee0a3; }
+  footer { color:var(--dim); font-size:12.5px; margin-top:28px; padding:14px 4px 30px;
+           border-top:1px solid #262c38; }
+  footer p { margin:6px 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>每日晨报 <small>2026-12-04 周五</small></h1>
+  <div class="meta">抓取窗口 30 小时 · 候选 30 条 · 入选 3 条 · 已对照近期晨报去重</div>
+</header>
+
+<nav>
+  <a href="./" class="home">← 主页</a> <a href="#tech">🛠 2</a> <a href="#phil">🏛 1</a>
+</nav>
+
+<h2 class="tech" id="tech">🛠 技术（AI4DB / DB4AI / 稳定性 / vibe coding）</h2><div class="card">
+  <h3><a href="https://www.percona.com/blog/stop-fighting-synchronous-replication-meet-wait-for-lsn-part-3-numbers-tuning-and-bugs/">1. PostgreSQL 19 WAIT FOR LSN 第三部分：压测数据、调优参数与两个 Bug</a></h3>
+  <div class="orig">Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Part 3 – numbers, tuning and bugs</div>
+  <div class="tags">Percona Blog · PostgreSQL / 同步复制 / 稳定性工程 · 约 10 分钟 · <span class="score">★4.5</span></div>
+  <p class="abstract"><b>摘要:</b>Percona博主公布PostgreSQL 19 WAIT FOR LSN压测数据与调参建议，并披露两个已报上游bug。途虎DBA可直接对照配置表优化主从延迟边界，bug细节可作为团队Runbook中同步复制故障排查的已知问题锚点。</p>
+  <p class="action"><b>落地:</b>精读Part 3中tuning矩阵，将WAIT FOR LSN超时阈值与团队现有synchronous_commit配置做差异对比，更新至主从延迟Runbook。</p>
+</div><div class="card">
+  <h3><a href="https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/">2. Amazon 的六页纸写作文化是否正被 AI 瓦解？</a></h3>
+  <div class="orig">The Pulse: Is Amazon’s writing culture collapsing because of AI?</div>
+  <div class="tags">The Pragmatic Engineer · AI工具链 / 组织文化 / 工程管理 · 约 8 分钟 · <span class="score">★3.6</span></div>
+  <p class="abstract"><b>摘要:</b>前Amazon工程师指出六页纸文档正被AI生成与消费，担忧其削弱深度决策文化。对关注AI工具链的DBA，此文提供了组织引入AI辅助写作时的具体反例，可作为团队制定AI使用规范与文档评审流程的价值锚点。</p>
+  <p class="action"><b>落地:</b>将文中“AI-read导致批判性思考退化”的观察抄进一页备忘，与团队SRE/DBA讨论是否限制AI生成生产变更评审文档的使用范围。</p>
+</div>
+<h2 class="phil" id="phil">🏛 哲学与辩论</h2><div class="card">
+  <h3><a href="https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality">3. 跌落之后：我如何帮助父亲面对新的现实</a></h3>
+  <div class="orig">Anatomy of a fall</div>
+  <div class="tags">Psyche · 存在主义 / 衰老与尊严 / 辩论素材 · 约 10 分钟 · <span class="score">★3.4</span></div>
+  <p class="abstract"><b>摘要:</b>作者记述父亲跌倒后拒绝接受身体受限，反复引用里尔克“你必须改变你的生活”却无力自处，呈现衰老与尊严的张力。对辩手而言，这是“具体的人”在存在主义命题中的真实两难案例，可作为价值辩中“自由与处境”的素材。</p>
+  <p class="action"><b>落地:</b>将父亲“引用里尔克却拒绝改变”的自矛盾处摘录至辩论素材库，标注存在主义“自欺”与“承认有限性”的辩题切口。</p>
+</div>
+
+<footer>
+<p><b>缺席源:</b>科学类候选缺席：本次抓取未包含物理/生命科学/认知科学原始论文，arXiv cs.DB源因403错误抓取失败；热点/新闻类无达标候选：36kr等源均为商业快讯或无关领域资讯，对资深DBA相关度与深度不足，未达3.4入选线。</p>
+<p><b>缺席说明:</b>技术层仅2条、哲学层1条达标；科学层与热点层无达标候选，严格执行宁缺毋滥。Amazon写作文化条目经评估属于工程文化深度分析，非纯名人访谈，符合画像第4/6优先级。</p>
+<p><b>反馈:</b>回复"晨报反馈:条目序号 + 有用/无用 + 一句话"</p>
+</footer>
+
+</body>
+</html>

@@ -18,6 +18,7 @@ import sys
 import urllib.request
 from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent          # cloud/
 REPO = ROOT.parent                               # 仓库根
@@ -377,7 +378,7 @@ def main():
     if not api_key:
         sys.exit("KIMI_API_KEY missing")
 
-    now = datetime.now()
+    now = datetime.now(ZoneInfo(TZ_LABEL))
     date_str = args.date or now.strftime("%Y-%m-%d")
     d = datetime.strptime(date_str, "%Y-%m-%d")
     weekday = "周一 周二 周三 周四 周五 周六 周日".split()[d.weekday()]

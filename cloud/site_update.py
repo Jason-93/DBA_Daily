@@ -10,6 +10,7 @@ import argparse
 import re
 from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 REPO = Path(__file__).resolve().parent.parent
 INDEX = REPO / "index.html"
@@ -30,7 +31,7 @@ def main():
     ap.add_argument("--label", required=True, help="列表日期显示,如 10-28 / 2026-W44")
     ap.add_argument("--title", required=True)
     args = ap.parse_args()
-    today = datetime.now().strftime("%Y-%m-%d")
+    today = datetime.now(ZoneInfo("Asia/Shanghai")).strftime("%Y-%m-%d")
     index = INDEX.read_text()
     sitemap = SITEMAP.read_text()
 
@@ -63,7 +64,7 @@ def main():
     index = bump_stat(index, stat_name)
     if args.mode == "daily":
         index = re.sub(r'(<div class="stat"><b>)\d{2}-\d{2}(</b><span>最近更新</span></div>)',
-                       rf"\g<1>{datetime.now().strftime('%m-%d')}\g<2>", index)
+                       rf"\g<1>{datetime.now(ZoneInfo("Asia/Shanghai")).strftime('%m-%d')}\g<2>", index)
 
     # 4) sitemap
     entry = f'  <url><loc>{loc}</loc><lastmod>{today}</lastmod><priority>0.8</priority></url>\n'

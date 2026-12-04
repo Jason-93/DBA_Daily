@@ -285,7 +285,7 @@ def render_weekly(week_id, range_label, meta_line, result):
     title = f"周日专题 · {week_id}"
     url = f"https://jason-93.github.io/DBA_Daily/weekly/{week_id}.html"
     desc = f"周日专题 {week_id}：本周 AI4DB/DB4AI/稳定性雷达、辩题素材包、论文精读推荐与反馈回顾。"
-    today = datetime.now().strftime("%Y-%m-%d")
+    today = datetime.now(ZoneInfo(TZ_LABEL)).strftime("%Y-%m-%d")
 
     body = ['\n<h2 class="radar" id="radar">一、本周 AI4DB / DB4AI / 稳定性雷达</h2>']
     md = [f"# 周日专题 · {week_id}（{range_label}）\n", f"> {meta_line}\n"]

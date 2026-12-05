@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>晨报 · 2026-12-05</title>
+<meta name="description" content="每日晨报 · 2026-12-05：入选 4 条精选，附相关度评分与内容摘要。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://jason-93.github.io/DBA_Daily/2026-12-05.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DBA Daily">
+<meta property="og:title" content="晨报 · 2026-12-05">
+<meta property="og:description" content="每日晨报 · 2026-12-05：入选 4 条精选，附相关度评分与内容摘要。">
+<meta property="og:url" content="https://jason-93.github.io/DBA_Daily/2026-12-05.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="晨报 · 2026-12-05">
+<meta name="twitter:description" content="每日晨报 · 2026-12-05：入选 4 条精选，附相关度评分与内容摘要。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "晨报 · 2026-12-05",
+  "description": "每日晨报 · 2026-12-05：入选 4 条精选，附相关度评分与内容摘要。",
+  "url": "https://jason-93.github.io/DBA_Daily/2026-12-05.html",
+  "datePublished": "2026-12-05",
+  "inLanguage": "zh-CN",
+  "author": { "@type": "Organization", "name": "DBA Daily" }
+}
+</script>
+<style>
+:root { --bg:#0f1115; --card:#1a1e26; --text:#e8eaf0; --dim:#9aa3b2;
+          --accent:#6ea8fe; --tech:#4cc38a; --phil:#c792ea; --news:#f78c6c; --sci:#82aaff; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:-apple-system,"PingFang SC","Helvetica Neue",sans-serif;
+         line-height:1.7; padding:16px; max-width:720px; margin:0 auto; }
+  header { padding:18px 4px 10px; }
+  h1 { font-size:22px; } h1 small { font-size:13px; color:var(--dim); font-weight:normal; }
+  .meta { color:var(--dim); font-size:12.5px; margin-top:6px; }
+  nav { background:var(--card); border-radius:12px; padding:12px 16px; margin:14px 0 20px; font-size:14px; }
+  nav a { color:var(--accent); text-decoration:none; margin-right:16px; }
+  nav a.home { color:var(--text); font-weight:600; }
+  h2 { font-size:16px; margin:26px 4px 12px; padding-left:10px; border-left:3px solid var(--accent); }
+  h2.tech { border-color:var(--tech); } h2.phil { border-color:var(--phil); }
+  h2.news { border-color:var(--news); } h2.sci { border-color:var(--sci); }
+  .card { background:var(--card); border-radius:12px; padding:16px 18px; margin-bottom:12px; }
+  .card h3 { font-size:15.5px; line-height:1.5; }
+  .card h3 a { color:var(--text); text-decoration:none; }
+  .card h3 a:hover { color:var(--accent); text-decoration:underline; }
+  .orig { color:var(--dim); font-size:12.5px; font-style:italic; margin-top:2px; }
+  .tags { margin:8px 0; font-size:12px; color:var(--dim); }
+  .score { color:#ffd479; font-weight:600; }
+  .abstract { font-size:13px; margin:6px 0 2px; color:#c9cfda; }
+  .abstract b { color:var(--accent); }
+  .action { font-size:13px; margin:2px 0 2px; color:#c9cfda; }
+  .action b { color:#7ee0a3; }
+  footer { color:var(--dim); font-size:12.5px; margin-top:28px; padding:14px 4px 30px;
+           border-top:1px solid #262c38; }
+  footer p { margin:6px 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>每日晨报 <small>2026-12-05 周六</small></h1>
+  <div class="meta">抓取窗口 30 小时 · 候选 32 条 · 入选 4 条 · 已对照近期晨报去重</div>
+</header>
+
+<nav>
+  <a href="./" class="home">← 主页</a> <a href="#tech">🛠 2</a> <a href="#phil">🏛 1</a> <a href="#sci">🔬 1</a>
+</nav>
+
+<h2 class="tech" id="tech">🛠 技术（AI4DB / DB4AI / 稳定性 / vibe coding）</h2><div class="card">
+  <h3><a href="https://www.percona.com/blog/know-before-you-alter-comparing-mysql-schemas-with-pt-schema-diff/">1. 变更前必查：用 pt-schema-diff 比对 MySQL Schema</a></h3>
+  <div class="orig">Know Before You ALTER: Comparing MySQL Schemas with pt-schema-diff</div>
+  <div class="tags">Percona Blog · MySQL / Schema 变更 / 稳定性工程 · 约 8 分钟 · <span class="score">★3.5</span></div>
+  <p class="abstract"><b>摘要:</b>Percona Toolkit 的 pt-schema-diff 可自动比对生产、Staging、QA 及开发环境的 MySQL Schema，锁定变更前的隐性差异。对途虎 DBA 而言，这是在变更评审中嵌入自动化卡点、降低环境漂移风险的直接手段，可把 diff 结果接入现有发布流水线。</p>
+  <p class="action"><b>落地:</b>在下次 MySQL 变更评审中，强制加入 pt-schema-diff 环境比对步骤，并将差异报告抄送值班 DBA。</p>
+</div><div class="card">
+  <h3><a href="https://www.percona.com/blog/fixing-redis-cluster-shard-importing-the-wrong-rdb/">2. 修复 Redis 集群分片误导入错误 RDB 文件</a></h3>
+  <div class="orig">Fixing Redis cluster shard importing the wrong RDB</div>
+  <div class="tags">Percona Blog · Redis / 故障排查 / 稳定性工程 · 约 8 分钟 · <span class="score">★3.6</span></div>
+  <p class="abstract"><b>摘要:</b>Redis 集群节点启动时可能错误加载为单实例或其他分片准备的 RDB 文件，导致数据归属错乱与扫描异常。该文提供了根因定位与修复路径，途虎 DBA 可将此案例直接写入 Redis 故障 runbook，作为集群重启与迁移操作的检查清单。</p>
+  <p class="action"><b>落地:</b>将文中 RDB 导入错误的排查步骤提炼为一页 Redis 集群重启检查单，同步到值班手册。</p>
+</div>
+<h2 class="phil" id="phil">🏛 哲学与辩论</h2><div class="card">
+  <h3><a href="https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind">3. 当我消失时：癫痫、自我与意识的残存</a></h3>
+  <div class="orig">When I vanished</div>
+  <div class="tags">Aeon · 哲学 / 认知科学 / 辩论素材 · 约 8 分钟 · <span class="score">★3.5</span></div>
+  <p class="abstract"><b>摘要:</b>作者记录了一次癫痫发作中“自我感”溶解而意识仍存的异常体验，并借助哲学框架重新审视身心同一性命题。对偏好价值辩的读者而言，这是极具张力的真实两难案例，可直接作为“自我是否可还原为生理状态”辩题的一手素材。</p>
+  <p class="action"><b>落地:</b>精读后半部分的哲学分析段落，摘录“无我而仍有意识”的论证链条存入辩论素材库。</p>
+</div>
+<h2 class="sci" id="sci">🔬 科学</h2><div class="card">
+  <h3><a href="https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/">4. 雪蝇抗冻之谜：跨越物种的抗冻蛋白策略</a></h3>
+  <div class="orig">‘They Should Be Dead’: How Snow Insects Survive Freezing Temps</div>
+  <div class="tags">Quanta Magazine · 生命科学 / 极端环境 / 辩题素材 · 约 8 分钟 · <span class="score">★3.5</span></div>
+  <p class="abstract"><b>摘要:</b>Quanta 报道雪蝇如何在零下环境中整合动物界多种抗冻策略维持生命活动，揭示极端低温适应的分子机制。对关注认知科学与生命科学的读者而言，这是理解“生命边界可拓展性”的绝佳切口，可作为技术哲学辩题中“人类是否应当突破自然极限”的科学锚点。</p>
+  <p class="action"><b>落地:</b>扫读即可，重点保存文中提到的跨物种抗冻策略分类，用于拓宽技术哲学辩题的科学论据库。</p>
+</div>
+
+<footer>
+<p><b>缺席源:</b>arXiv cs.DB（HTTPError: 403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.DB）。</p>
+<p><b>缺席说明:</b>技术层仅入选 2 条，远低于 4–6 条配额。原因是候选集中 Percona、Simon Willison、Vespa 等源虽多，但大多为 Raspberry Pi 随笔、Python 播客、Datasette 基础教程、后量子密码短讯等，与途虎 DBA 当前核心关切（AI4DB、DB4AI、稳定性工程）的相关度或深度不足，严格按五维加权打分未达 3.4 门槛，故宁缺毋滥。热点层无达标候选。</p>
+<p><b>反馈:</b>回复"晨报反馈:条目序号 + 有用/无用 + 一句话"</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>晨报 · 2026-12-08</title>
+<meta name="description" content="每日晨报 · 2026-12-08：入选 7 条精选，附相关度评分与内容摘要。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://jason-93.github.io/DBA_Daily/2026-12-08.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DBA Daily">
+<meta property="og:title" content="晨报 · 2026-12-08">
+<meta property="og:description" content="每日晨报 · 2026-12-08：入选 7 条精选，附相关度评分与内容摘要。">
+<meta property="og:url" content="https://jason-93.github.io/DBA_Daily/2026-12-08.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="晨报 · 2026-12-08">
+<meta name="twitter:description" content="每日晨报 · 2026-12-08：入选 7 条精选，附相关度评分与内容摘要。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "晨报 · 2026-12-08",
+  "description": "每日晨报 · 2026-12-08：入选 7 条精选，附相关度评分与内容摘要。",
+  "url": "https://jason-93.github.io/DBA_Daily/2026-12-08.html",
+  "datePublished": "2026-12-08",
+  "inLanguage": "zh-CN",
+  "author": { "@type": "Organization", "name": "DBA Daily" }
+}
+</script>
+<style>
+:root { --bg:#0f1115; --card:#1a1e26; --text:#e8eaf0; --dim:#9aa3b2;
+          --accent:#6ea8fe; --tech:#4cc38a; --phil:#c792ea; --news:#f78c6c; --sci:#82aaff; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:-apple-system,"PingFang SC","Helvetica Neue",sans-serif;
+         line-height:1.7; padding:16px; max-width:720px; margin:0 auto; }
+  header { padding:18px 4px 10px; }
+  h1 { font-size:22px; } h1 small { font-size:13px; color:var(--dim); font-weight:normal; }
+  .meta { color:var(--dim); font-size:12.5px; margin-top:6px; }
+  nav { background:var(--card); border-radius:12px; padding:12px 16px; margin:14px 0 20px; font-size:14px; }
+  nav a { color:var(--accent); text-decoration:none; margin-right:16px; }
+  nav a.home { color:var(--text); font-weight:600; }
+  h2 { font-size:16px; margin:26px 4px 12px; padding-left:10px; border-left:3px solid var(--accent); }
+  h2.tech { border-color:var(--tech); } h2.phil { border-color:var(--phil); }
+  h2.news { border-color:var(--news); } h2.sci { border-color:var(--sci); }
+  .card { background:var(--card); border-radius:12px; padding:16px 18px; margin-bottom:12px; }
+  .card h3 { font-size:15.5px; line-height:1.5; }
+  .card h3 a { color:var(--text); text-decoration:none; }
+  .card h3 a:hover { color:var(--accent); text-decoration:underline; }
+  .orig { color:var(--dim); font-size:12.5px; font-style:italic; margin-top:2px; }
+  .tags { margin:8px 0; font-size:12px; color:var(--dim); }
+  .score { color:#ffd479; font-weight:600; }
+  .abstract { font-size:13px; margin:6px 0 2px; color:#c9cfda; }
+  .abstract b { color:var(--accent); }
+  .action { font-size:13px; margin:2px 0 2px; color:#c9cfda; }
+  .action b { color:#7ee0a3; }
+  footer { color:var(--dim); font-size:12.5px; margin-top:28px; padding:14px 4px 30px;
+           border-top:1px solid #262c38; }
+  footer p { margin:6px 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>每日晨报 <small>2026-12-08 周二</small></h1>
+  <div class="meta">抓取窗口 30 小时 · 候选 37 条 · 入选 7 条 · 已对照近期晨报去重</div>
+</header>
+
+<nav>
+  <a href="./" class="home">← 主页</a> <a href="#tech">🛠 4</a> <a href="#phil">🏛 2</a> <a href="#sci">🔬 1</a>
+</nav>
+
+<h2 class="tech" id="tech">🛠 技术（AI4DB / DB4AI / 稳定性 / vibe coding）</h2><div class="card">
+  <h3><a href="https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/">1. Amazon Aurora/RDS PostgreSQL 并行查询实战：挑战、监控与最佳实践（Part 2）</a></h3>
+  <div class="orig">Parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL, Part 2: Challenges, monitoring, and best practices</div>
+  <div class="tags">AWS Database Blog · 云原生 / PostgreSQL / 可观测性 · 约 10 分钟 · <span class="score">★4.1</span></div>
+  <p class="abstract"><b>摘要:</b>本文剖析Aurora与RDS PostgreSQL并行查询在生产环境引发的CPU饱和与性能抖动问题，提供基于CloudWatch Database Insights的监控方法与何时启闭的决策框架。对途虎DBA而言，可将文中的并行度阈值与告警模板直接纳入团队PostgreSQL巡检runbook，作为稳定性治理抓手。</p>
+  <p class="action"><b>落地:</b>精读「监控指标与启闭策略」章节，提取并行查询的CPU阈值与告警规则，补充至团队PostgreSQL运维runbook。</p>
+</div><div class="card">
+  <h3><a href="https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1/">2. Amazon Aurora/RDS PostgreSQL 并行查询原理与执行计划详解（Part 1）</a></h3>
+  <div class="orig">Understanding parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL: Part 1</div>
+  <div class="tags">AWS Database Blog · 云原生 / PostgreSQL / 查询优化 · 约 10 分钟 · <span class="score">★4.0</span></div>
+  <p class="abstract"><b>摘要:</b>系统介绍PostgreSQL并行查询在托管环境中的工作机制，逐类拆解并行顺序扫描、连接与聚合的执行计划与真实耗时差异。适合作为团队内部技术分享的底层知识储备，帮助DBA在诊断慢查询时快速识别并行计划失效场景。</p>
+  <p class="action"><b>落地:</b>将文中并行操作类型与执行计划示例整理为一页备忘，用于团队内部分享及新成员ramp up培训。</p>
+</div><div class="card">
+  <h3><a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">3. Copilot Fusion 登顶编码代理榜首：模型编排与成本优化解析</a></h3>
+  <div class="orig">Copilot Fusion: #1 among coding agents, at one-third the cost</div>
+  <div class="tags">GitHub Blog · AI工具链 / vibe coding / 工程效能 · 约 8 分钟 · <span class="score">★4.0</span></div>
+  <p class="abstract"><b>摘要:</b>GitHub官方披露Copilot Fusion的架构设计，通过动态选择模型、工作流与推理深度，在Coding Agent Index排名第一且成本仅为竞品三分之一。对处于ramp up期的DBA团队，可据此评估是否将AI代理纳入日常Schema变更与SQL review工具链。</p>
+  <p class="action"><b>落地:</b>评估团队现有SQL review流程，选取一个低峰时段试用Copilot Fusion处理历史慢查询优化需求，对比人工与代理的改写质量。</p>
+</div><div class="card">
+  <h3><a href="https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/">4. 基于 Trusted Language Extensions 的 PostgreSQL 细粒度访问控制</a></h3>
+  <div class="orig">Access control with Trusted Language Extensions for PostgreSQL</div>
+  <div class="tags">AWS Database Blog · 云原生 / PostgreSQL / 安全 · 约 8 分钟 · <span class="score">★3.7</span></div>
+  <p class="abstract"><b>摘要:</b>在无法直接修改pg_hba.conf的RDS/Aurora PostgreSQL环境中，利用pg_tle的clientauth钩子实现按用户、按网络段的访问控制与denylist机制。途虎DBA可直接将此方案用于加固生产实例的网络准入，弥补托管数据库的安全配置缺口。</p>
+  <p class="action"><b>落地:</b>梳理生产环境PostgreSQL实例的网络访问策略，对照文中denylist与per-user规则示例，制定pg_tle加固试点方案。</p>
+</div>
+<h2 class="phil" id="phil">🏛 哲学与辩论</h2><div class="card">
+  <h3><a href="https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative">5. 归属的许可：谁有权决定难民的去留</a></h3>
+  <div class="orig">Permission to belong</div>
+  <div class="tags">Aeon · 价值辩 / 政治哲学 / 阿伦特 · 约 12 分钟 · <span class="score">★4.1</span></div>
+  <p class="abstract"><b>摘要:</b>从斯里兰卡到温哥华岛的真实难民案例出发，论证“决定谁有资格归属”不应是国家独占的特权，而应是具体处境中人与人互动的伦理结果。为价值辩提供“国家主权vs个体归属”的鲜活切口，可直接对接阿伦特关于民族国家与无国籍者困境的论述。</p>
+  <p class="action"><b>落地:</b>将文中Mullaitivu与Vancouver Island的两难案例摘录至辩论素材库，标注与阿伦特《极权主义的起源》中“无国籍者”章节的呼应点。</p>
+</div><div class="card">
+  <h3><a href="https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind">6. 煤气灯效应如何让人怀疑自我的神经科学机制</a></h3>
+  <div class="orig">The neuroscience of how gaslighting makes you doubt your own mind</div>
+  <div class="tags">Psyche · 认知科学 / 神经科学 / 心理哲学 · 约 10 分钟 · <span class="score">★3.5</span></div>
+  <p class="abstract"><b>摘要:</b>以神经科学视角重新解释煤气灯效应，指出受害者reality monitoring系统受损的神经机制，并提出基于认知重建的恢复路径。对偏好“矛盾处境中的具体的人”的辩手而言，文中受害者如何在信任崩塌与自我保存之间挣扎的案例，可作为探讨“客观真实vs主体间信任”的辩题素材。</p>
+  <p class="action"><b>落地:</b>提取文中关于reality monitoring受损的实验证据与恢复策略，存入认知科学素材库，备用于“技术时代的自我认知”类辩题。</p>
+</div>
+<h2 class="sci" id="sci">🔬 科学</h2><div class="card">
+  <h3><a href="https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/">7. 从玻尔兹曼大脑的荒诞中我们能学到什么</a></h3>
+  <div class="orig">What Can We Learn From the Absurdity of Boltzmann Brains?</div>
+  <div class="tags">Quanta Magazine · 统计物理 / 宇宙学 / 认知科学 · 约 10 分钟 · <span class="score">★3.6</span></div>
+  <p class="abstract"><b>摘要:</b>探讨统计力学中“玻尔兹曼大脑”悖论——热寂宇宙中随机涨落出的意识体比真实演化史更可能存在的推论，及其作为理论标尺对宇宙学模型的约束。可为关注物理与认知科学交叉的读者提供“意识在物理世界中的位置”这一经典问题的最新理论进展。</p>
+  <p class="action"><b>落地:</b>扫读即可，重点标记文中提及的统计力学模型与宇宙学推论，留待后续精读意识问题交叉文献时追溯。</p>
+</div>
+
+<footer>
+<p><b>缺席源:</b>arXiv cs.DB（HTTPError: 403 Client Error: Forbidden for url）。</p>
+<p><b>缺席说明:</b>技术层入选4条，聚焦PostgreSQL并行查询治理、托管环境安全加固及AI编码代理；哲学层入选2条，分别对应政治哲学与认知科学；科学层入选1条物理/宇宙学；热点层无达标候选（36氪条目多为商业短讯或人物专访体，与DBA技术兴趣相关度不足且深度低于3.4）。arXiv cs.DB因403错误缺席。</p>
+<p><b>反馈:</b>回复"晨报反馈:条目序号 + 有用/无用 + 一句话"</p>
+</footer>
+
+</body>
+</html>

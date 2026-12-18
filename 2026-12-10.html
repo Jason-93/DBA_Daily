@@ -74,20 +74,20 @@
   <h3><a href="https://www.pingcap.com/blog/tidb-scaile-2026-keynote-tidb-x-ai-agents/">1. Agent 平台催生数百万数据库实例，TiDB X 如何支撑这一新维度</a></h3>
   <div class="orig">Why Agent Platforms Need Millions of Databases, and How TiDB X Serves Them</div>
   <div class="tags">PingCAP Blog · AI4DB / 云原生分布式数据库 · 约 8 分钟 · <span class="score">★4.3</span></div>
-  <p class="abstract"><b>摘要:</b>TiDB Cloud Starter 上超 300 万实例中 99% 以上由 Agent 创建，半年内从数万激增至数百万，实例规模本身成为独立扩展维度。对途虎 DBA 而言，这揭示了 AI Agent 时代数据库治理的新范式：实例爆炸式增长要求重构容量规划与多租户隔离策略，可直接借鉴 TiDB X 的 Serverless 架构思路应对车内服务 Agent 化趋势。</p>
-  <p class="action"><b>落地:</b>在团队周会分享此文，讨论若途虎智能诊断 Agent 全面推广，现有 MySQL/Redis 实例数可能面临的 10 倍级增长及连接池治理预案。</p>
+  <p class="abstract"><b>摘要:</b>TiDB Cloud Starter 上超 300 万实例中 99% 以上由 Agent 创建，半年内从数万激增至数百万，实例规模本身成为独立扩展维度。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div><div class="card">
   <h3><a href="https://qdrant.tech/blog/ai-written-search-vs-embeddings/">2. Astra 手写向量超越嵌入模型：向量检索的新变量</a></h3>
   <div class="orig">Astra Beat Embeddings. Which Ones?</div>
   <div class="tags">Qdrant Blog · DB4AI / 向量数据库 · 约 8 分钟 · <span class="score">★4.2</span></div>
   <p class="abstract"><b>摘要:</b>Qdrant 团队解析 GPT-6.2 Astra「手写向量」击败传统嵌入模型的技术内涵，指出其并非权重空间编程，而是对搜索工程既有逻辑的延续与超越。对深耕向量底座的 DBA 而言，这预示着混合检索架构需为「模型原生向量」预留兼容层，避免未来半年因嵌入范式迭代导致重建索引。</p>
-  <p class="action"><b>落地:</b>将文中 Astra 向量与现有 embedding 模型的差异点整理成半页备忘，发给负责途虎知识库 RAG 召回的同事评估混合检索升级路径。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div><div class="card">
   <h3><a href="https://simonwillison.net/2026/Dec/9/running-local-llms/">3. 在 Datasette 内嵌 Qwen 本地 LLM 实现数据智能分析</a></h3>
   <div class="orig">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</div>
   <div class="tags">Simon Willison's Weblog · AI 工具链 / vibe coding · 约 8 分钟 · <span class="score">★4.1</span></div>
   <p class="abstract"><b>摘要:</b>Simon Willison 发布 datasette-llama-server 插件，使 Datasette 能通过本地 llama-server 子进程调用 Qwen 等 GGUF 模型，以 OpenAI 兼容 API 实现数据查询与自然语言分析闭环。对 DBA 而言，这是低成本的「Text2SQL+诊断」原型工具，可在本地安全环境快速验证大模型分析慢日志或元数据的可行性。</p>
-  <p class="action"><b>落地:</b>本周内用 uvx 一键启动该组合，拿途虎脱敏后的慢查询日志 CSV 做本地 Qwen 分析原型，评估输出质量是否达到生产辅助决策门槛。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div>
 <h2 class="phil" id="phil">🏛 哲学与辩论</h2><div class="card">
   <h3><a href="https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well">4. 中国古代寓言中的「不知之知」与照护伦理</a></h3>

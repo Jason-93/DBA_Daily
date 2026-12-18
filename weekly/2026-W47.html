@@ -73,17 +73,17 @@
 
 <h2 class="radar" id="radar">一、本周 AI4DB / DB4AI / 稳定性雷达</h2><div class="card">
   <p><b>1. 价值语义层：让Agent直接理解数据库操作 (入选)</b></p>
-  <p>论文提出面向Agentic AI的价值语义层，通过桥接分析概念与数据库操作使LLM Agent直接理解数据库。这是AI4DB从“辅助工具”走向“自主操作”的架构锚点，可为途虎团队自治运维系统提供元数据设计范式，避免硬编码适配成本。</p>
+  <p>论文提出面向Agentic AI的价值语义层，通过桥接分析概念与数据库操作使LLM Agent直接理解数据库。</p>
   <p class="judge">AI4DB正从“自然语言转SQL”迈向“Agent自主操作数据库”，元数据层设计将成为团队构建自治运维系统的必争之地。</p>
   <a class="link" href="https://arxiv.org/abs/2611.23629">arXiv:2611.23629</a>
 </div><div class="card">
   <p><b>2. 基于Kiro与MCP的Aurora/RDS AI DBA助手落地 (入选)</b></p>
-  <p>AWS展示通过Kiro与两个MCP服务器构建AI DBA助手，以自然语言调查Aurora PostgreSQL性能事故并输出修复建议。途虎DBA团队可直接借鉴其MCP+CloudWatch+Database Insights的Agent架构，作为内部AI诊断产品的参考范式。</p>
+  <p>AWS展示通过Kiro与两个MCP服务器构建AI DBA助手，以自然语言调查Aurora PostgreSQL性能事故并输出修复建议。</p>
   <p class="judge">MCP协议正成为AI Agent与基础设施交互的事实标准，DBA团队需尽快评估内部监控/诊断接口的MCP化改造。</p>
   <a class="link" href="https://aws.amazon.com/blogs/database/build-an-ai-powered-dba-assistant-for-amazon-aurora-and-amazon-rds-with-kiro/">AWS Database Blog</a>
 </div><div class="card">
   <p><b>3. ElastiCache for Valkey支持分布式KV缓存，自托管LLM降本40% (入选)</b></p>
-  <p>AWS宣布ElastiCache for Valkey正式支持分布式KV Cache，可让自托管LLM推理成本最高降40%、首Token延迟降80%。若途虎部署私有化大模型，可将此作为RAG与推理层的缓存底座方案，直接对标团队降本目标。</p>
+  <p>AWS宣布ElastiCache for Valkey正式支持分布式KV Cache，可让自托管LLM推理成本最高降40%、首Token延迟降80%。</p>
   <p class="judge">私有化大模型部署成本过高是RAG底座落地的核心瓶颈，分布式KV缓存将成为DB4AI基础设施的标配组件。</p>
   <a class="link" href="https://aws.amazon.com/blogs/database/announcing-distributed-kv-caching-for-self-hosted-llms-with-amazon-elasticache/">AWS Database Blog</a>
 </div><div class="card">
@@ -121,8 +121,8 @@
   <p><b>可更新的学习型自适应索引 (arXiv:2508.03471)</b></p>
   <a class="link" href="https://arxiv.org/abs/2508.03471">arxiv.org/abs/2508.03471</a>
   <p>arXiv 2025, AI4DB内核方向, 五维评分 4.5/5</p>
-  <p><b>导读：</b>论文提出支持实时更新的学习型自适应索引，在动态工作负载下通过增量学习避免传统索引重建开销，将ML模型嵌入存取路径层。实验表明其在混合读写场景下显著降低延迟与存储成本。对途虎DBA，这是AI4DB从“外围工具”下沉到“引擎内核”的路标，揭示自治数据库索引自治的理论边界与工程可能。</p>
-  <p><b>怎么读：</b>精读第3-4节增量更新机制与并发控制策略，对比现有BRIN/Bloom索引在途虎订单表的适用边界；将论文算法草图抄入团队“自治索引”技术预研看板，标注与当前pt-online-schema-change的兼容风险。</p>
+  <p><b>导读：</b>论文提出支持实时更新的学习型自适应索引，在动态工作负载下通过增量学习避免传统索引重建开销，将ML模型嵌入存取路径层。 实验表明其在混合读写场景下显著降低延迟与存储成本。</p>
+  <p><b>怎么读：</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div>
 <h2 id="feedback">四、反馈回顾</h2><div class="note">feedback.md 无新反馈，本周权重不调整。若你对AI4DB与稳定性工程的配比、或哲学辩题的抽象程度有新体感，欢迎随时反馈以校准下周选稿。</div>
 

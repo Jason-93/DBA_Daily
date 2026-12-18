@@ -85,17 +85,38 @@ WEEKLY_CSS = """
   footer { color:var(--dim); font-size:12.5px; margin-top:28px; padding:14px 4px 30px; border-top:1px solid #262c38; }
 """.strip()
 
-PROFILE = """读者画像：途虎 DBA，9 年经验（美团/bigo/建信金科/字节），ramp up 阶段；痛点是深度饥渴+技术视野变窄，不缺热点。
-技术兴趣优先级：1 AI4DB（大模型做数据库运维/诊断/调优/Text2SQL/自治库）2 DB4AI（向量数据库、RAG 底座、混合检索）3 稳定性工程（SRE/故障治理/可观测）4 vibe coding/AI 工具链 5 云原生与分布式数据库 6 职业转型。
-辩论：多年辩龄，偏好价值辩/哲理辩，关注「矛盾处境中的具体的人」；高价值素材=真实两难案例+哲学框架。
-哲学：康德黑格尔到存在主义有底子，阅读顺序 伯林→阿伦特→加缪→海德格尔；反感纯概念游戏。
-科学：物理/生命科学/认知科学均可，尽量附原始论文链接。
-负面清单（不入选）：名人人物专访/访谈体；娱乐八卦。"""
+PROFILE = """公开读者画像：关注数据库运维、架构、稳定性和 AI 工具的技术读者。
+优先覆盖 AI4DB（诊断、调优、Text2SQL、自治库）、DB4AI（向量检索、RAG、混合检索）、可观测性、开发工具及分布式数据库。保留有原始出处的科学发现和适合讨论的真实伦理两难。
+避免娱乐八卦及名人访谈。建议应让读者能复现或据此作出技术判断。"""
 
 RUBRIC = """五维打分（0-5）：相关度35% 深度25% 可操作性20% 信源10% 时效与新颖10%；总分≥3.4 入选。
-摘要写法：先 1-2 句概括内容本身（做了什么/核心观点/关键数据），再 1-2 句点明对读者的价值（结合画像：可带回团队的手段、职业判断锚点、辩题切口），连成一段，≤120 字。
-落地建议：一条可执行动作（精读某部分/抄进 runbook/存素材库/装工具试用/写一页备忘），必须具体到读者团队场景，一句话；纯资讯可写「扫读即可」级。
+摘要写法：先 1-2 句概括内容本身（做了什么/核心观点/关键数据），再 1-2 句点明对读者的价值（可复现的验证手段、技术判断依据、辩题切口），连成一段，≤120 字。
+落地建议：一条可执行动作（精读某部分/抄进 runbook/存素材库/装工具试用/写一页备忘），以隔离测试环境、合成数据或公开样例为例，一句话；纯资讯可写「扫读即可」级。
 硬性规则：只允许用候选清单里真实抓取到的条目及其真实链接，禁止编造；某层无达标候选就留空并说明，不得凑数。"""
+PUBLICATION_RULES = """这是公开出版物。不得点名读者的单位、披露个人履历，或把未经公开信源证实的内部系统、数据、流程写成事实。落地建议写成独立、可复现的实验或条件句，不假设读者使用任何技术栈。可以保留有公开出处的机构、产品和案例名称。"""
+
+# 匹配把读者与履历或内部设施绑定的常见说法。不是对隐含身份的完整检测。
+PUBLIC_COPY_RISK = re.compile(
+    r"前东家|现东家|就职于|曾任职于|工作单位[：:]|读者所在单位|"
+    r"(?:你(?:们)?|贵司|贵公司|读者)(?:的|所在的)?(?:团队|公司)?"
+    r"[^。！？\n]{0,12}(?:现网|内网|生产集群|内部平台|内部系统|内部数据)|"
+    r"(?:在|梳理|对照|验证)[^。！？\n，；：]{1,14}(?:现网监控|内部技术分享会)"
+)
+
+
+def validate_public_copy(value):
+    """发布前检查所有生成文本；日志不打印被拦截的内容。"""
+    if isinstance(value, str):
+        if PUBLIC_COPY_RISK.search(value):
+            raise ValueError("Public copy check failed: reader affiliation or internal environment")
+    elif isinstance(value, dict):
+        for item in value.values():
+            validate_public_copy(item)
+    elif isinstance(value, list):
+        for item in value:
+            validate_public_copy(item)
+
+
 
 
 def esc(s):
@@ -402,6 +423,8 @@ def main():
 
 {RUBRIC}
 
+{PUBLICATION_RULES}
+
 今天是 {date_str} {weekday}。以下是过去 {hours} 小时抓取到的候选条目（JSON）：
 {json.dumps(cand, ensure_ascii=False)}
 
@@ -425,6 +448,7 @@ def main():
 条目编号按最终顺序，tech 在前。评分严格按五维加权，不要给候选条目里不存在的内容打分。"""
         print("calling Kimi API (daily selection)...")
         result = parse_json(call_api(prompt, api_key))
+        validate_public_copy(result)
         cand_urls = {c["url"] for c in cand}
         bad = [i["url"] for i in result["items"] if i["url"] not in cand_urls]
         if bad:
@@ -457,6 +481,8 @@ def main():
 
 {RUBRIC}
 
+{PUBLICATION_RULES}
+
 今天是 {date_str}。本周区间：{range_label}。请生成周日专题，只输出 JSON：
 {{
   "radar": [{{"title": "雷达条目标题(含判断)", "body": "支撑材料:本周发生了什么的具体描述,提及对应晨报日期",
@@ -483,6 +509,7 @@ def main():
 抓取失败的源：{json.dumps(absent, ensure_ascii=False)}"""
         print("calling Kimi API (weekly)...")
         result = parse_json(call_api(prompt, api_key, max_tokens=20000))
+        validate_public_copy(result)
         meta_line = (f"素材：本周晨报 + 200h 候选 {len(items)} 条"
                      + (f"（缺席源：{'；'.join(absent)}）" if absent else ""))
         md, html = render_weekly(week_id, range_label, meta_line, result)

@@ -74,20 +74,20 @@
   <h3><a href="https://www.percona.com/blog/pre-calculating-hugepages-for-postgresql/">1. PostgreSQL HugePages 预计算与稳定性调优实践</a></h3>
   <div class="orig">Pre-Calculating HugePages for PostgreSQL</div>
   <div class="tags">Percona Blog · PostgreSQL / 稳定性工程 · 约 8 分钟 · <span class="score">★3.7</span></div>
-  <p class="abstract"><b>摘要:</b>文章指出HugePages是PostgreSQL最关键的稳定性调参之一，预计算不足会导致启动失败或内存碎片，合理配置下甚至可提升30%性能。对途虎DBA而言，可将HugePages预计算公式固化到部署脚本，从源头消除因内核参数失误引发的凌晨故障，兼顾稳定性与性能收益。</p>
+  <p class="abstract"><b>摘要:</b>文章指出HugePages是PostgreSQL最关键的稳定性调参之一，预计算不足会导致启动失败或内存碎片，合理配置下甚至可提升30%性能。</p>
   <p class="action"><b>落地:</b>提取文中的HugePages计算公式与内核检查命令，写入PostgreSQL标准化装机checklist并验证现有集群配置。</p>
 </div><div class="card">
   <h3><a href="https://www.percona.com/blog/oracle-november-2026-cspu-mysql/">2. Oracle 11月CSPU安全补丁解析与Percona MySQL应对</a></h3>
   <div class="orig">Oracle’s November CSPU and Percona for MySQL</div>
   <div class="tags">Percona Blog · MySQL / 安全运维 · 约 8 分钟 · <span class="score">★3.8</span></div>
-  <p class="abstract"><b>摘要:</b>Oracle 11月CSPU发布10项MySQL安全补丁，其中3项可被远程无认证利用，Percona已逐条跟踪并给出修复优先级。途虎DBA可直接对照此分析评估生产集群CVE影响面，作为季度安全巡检的即时锚点，快速完成版本升级决策与风险通报。</p>
-  <p class="action"><b>落地:</b>将受影响的MySQL版本与修复方案抄入团队安全runbook，今日内完成途虎生产环境扫描核对。</p>
+  <p class="abstract"><b>摘要:</b>Oracle 11月CSPU发布10项MySQL安全补丁，其中3项可被远程无认证利用，Percona已逐条跟踪并给出修复优先级。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div><div class="card">
   <h3><a href="https://simonwillison.net/2026/Nov/24/llm-inflection-points/">3. Simon Willison：LLM年度三大能力拐点复盘</a></h3>
   <div class="orig">Three LLM inflection points in twelve months</div>
   <div class="tags">Simon Willison's Weblog · AI工具链 / 技术视野 · 约 8 分钟 · <span class="score">★3.5</span></div>
-  <p class="abstract"><b>摘要:</b>Simon Willison keynote提炼LLM与Coding Agent过去12个月的三次关键跃迁，指出工具链正向自主执行演进。对途虎DBA，这是判断AI4DB成熟度的关键时间轴，可据此识别自治运维中哪些能力已进入可落地窗口，避免过早投入或观望。</p>
-  <p class="action"><b>落地:</b>记录三个拐点对应的产品版本，写一页备忘评估途虎数据库运维流程中可被LLM增强的环节。</p>
+  <p class="abstract"><b>摘要:</b>Simon Willison keynote提炼LLM与Coding Agent过去12个月的三次关键跃迁，指出工具链正向自主执行演进。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div>
 
 <footer>

@@ -74,25 +74,25 @@
   <h3><a href="https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/">1. Amazon Aurora/RDS PostgreSQL 并行查询实战：挑战、监控与最佳实践（Part 2）</a></h3>
   <div class="orig">Parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL, Part 2: Challenges, monitoring, and best practices</div>
   <div class="tags">AWS Database Blog · 云原生 / PostgreSQL / 可观测性 · 约 10 分钟 · <span class="score">★4.1</span></div>
-  <p class="abstract"><b>摘要:</b>本文剖析Aurora与RDS PostgreSQL并行查询在生产环境引发的CPU饱和与性能抖动问题，提供基于CloudWatch Database Insights的监控方法与何时启闭的决策框架。对途虎DBA而言，可将文中的并行度阈值与告警模板直接纳入团队PostgreSQL巡检runbook，作为稳定性治理抓手。</p>
+  <p class="abstract"><b>摘要:</b>本文剖析Aurora与RDS PostgreSQL并行查询在生产环境引发的CPU饱和与性能抖动问题，提供基于CloudWatch Database Insights的监控方法与何时启闭的决策框架。</p>
   <p class="action"><b>落地:</b>精读「监控指标与启闭策略」章节，提取并行查询的CPU阈值与告警规则，补充至团队PostgreSQL运维runbook。</p>
 </div><div class="card">
   <h3><a href="https://aws.amazon.com/blogs/database/understanding-parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-1/">2. Amazon Aurora/RDS PostgreSQL 并行查询原理与执行计划详解（Part 1）</a></h3>
   <div class="orig">Understanding parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL: Part 1</div>
   <div class="tags">AWS Database Blog · 云原生 / PostgreSQL / 查询优化 · 约 10 分钟 · <span class="score">★4.0</span></div>
   <p class="abstract"><b>摘要:</b>系统介绍PostgreSQL并行查询在托管环境中的工作机制，逐类拆解并行顺序扫描、连接与聚合的执行计划与真实耗时差异。适合作为团队内部技术分享的底层知识储备，帮助DBA在诊断慢查询时快速识别并行计划失效场景。</p>
-  <p class="action"><b>落地:</b>将文中并行操作类型与执行计划示例整理为一页备忘，用于团队内部分享及新成员ramp up培训。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div><div class="card">
   <h3><a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">3. Copilot Fusion 登顶编码代理榜首：模型编排与成本优化解析</a></h3>
   <div class="orig">Copilot Fusion: #1 among coding agents, at one-third the cost</div>
   <div class="tags">GitHub Blog · AI工具链 / vibe coding / 工程效能 · 约 8 分钟 · <span class="score">★4.0</span></div>
-  <p class="abstract"><b>摘要:</b>GitHub官方披露Copilot Fusion的架构设计，通过动态选择模型、工作流与推理深度，在Coding Agent Index排名第一且成本仅为竞品三分之一。对处于ramp up期的DBA团队，可据此评估是否将AI代理纳入日常Schema变更与SQL review工具链。</p>
+  <p class="abstract"><b>摘要:</b>GitHub官方披露Copilot Fusion的架构设计，通过动态选择模型、工作流与推理深度，在Coding Agent Index排名第一且成本仅为竞品三分之一。</p>
   <p class="action"><b>落地:</b>评估团队现有SQL review流程，选取一个低峰时段试用Copilot Fusion处理历史慢查询优化需求，对比人工与代理的改写质量。</p>
 </div><div class="card">
   <h3><a href="https://aws.amazon.com/blogs/database/access-control-with-trusted-language-extensions-for-postgresql/">4. 基于 Trusted Language Extensions 的 PostgreSQL 细粒度访问控制</a></h3>
   <div class="orig">Access control with Trusted Language Extensions for PostgreSQL</div>
   <div class="tags">AWS Database Blog · 云原生 / PostgreSQL / 安全 · 约 8 分钟 · <span class="score">★3.7</span></div>
-  <p class="abstract"><b>摘要:</b>在无法直接修改pg_hba.conf的RDS/Aurora PostgreSQL环境中，利用pg_tle的clientauth钩子实现按用户、按网络段的访问控制与denylist机制。途虎DBA可直接将此方案用于加固生产实例的网络准入，弥补托管数据库的安全配置缺口。</p>
+  <p class="abstract"><b>摘要:</b>在无法直接修改pg_hba.conf的RDS/Aurora PostgreSQL环境中，利用pg_tle的clientauth钩子实现按用户、按网络段的访问控制与denylist机制。</p>
   <p class="action"><b>落地:</b>梳理生产环境PostgreSQL实例的网络访问策略，对照文中denylist与per-user规则示例，制定pg_tle加固试点方案。</p>
 </div>
 <h2 class="phil" id="phil">🏛 哲学与辩论</h2><div class="card">

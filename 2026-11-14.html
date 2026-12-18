@@ -74,7 +74,7 @@
   <h3><a href="https://aws.amazon.com/blogs/database/fix-amazon-aurora-mysql-error-63955-virtual-index-id-overflow/">1. 修复 Amazon Aurora MySQL 错误 63955：虚拟索引 ID 溢出</a></h3>
   <div class="orig">Fix Amazon Aurora MySQL error 63955: Virtual index ID overflow</div>
   <div class="tags">AWS Database Blog · 云原生 / 稳定性工程 / MySQL · 约 8 分钟 · <span class="score">★4.0</span></div>
-  <p class="abstract"><b>摘要:</b>AWS Aurora MySQL虚拟索引ID耗尽后，含虚拟列的CREATE INDEX将持续报错63955，且物理备份无法修复，需逻辑导出重建。这是云原生MySQL隐蔽容量边界案例，可纳入团队Aurora巡检清单并设计自动化探测。对ramp up阶段的云原生MySQL稳定性治理有直接落地价值。</p>
+  <p class="abstract"><b>摘要:</b>AWS Aurora MySQL虚拟索引ID耗尽后，含虚拟列的CREATE INDEX将持续报错63955，且物理备份无法修复，需逻辑导出重建。 这是云原生MySQL隐蔽容量边界案例，可纳入团队Aurora巡检清单并设计自动化探测。</p>
   <p class="action"><b>落地:</b>将文中识别与修复步骤抄入团队Aurora运维runbook，并添加一条CloudWatch告警探测虚拟索引ID使用率。</p>
 </div><div class="card">
   <h3><a href="https://aws.amazon.com/blogs/database/improve-rds-proxy-multiplexing-for-postgresql-part-1-common-causes/">2. 提升 RDS Proxy PostgreSQL 多路复用，第一部分：常见原因</a></h3>
@@ -92,7 +92,7 @@
   <h3><a href="https://aws.amazon.com/blogs/database/boosting-amazon-rds-with-aws-graviton5-benchmarks/">4. AWS Graviton5 加速 Amazon RDS for PostgreSQL：基准测试</a></h3>
   <div class="orig">Boosting Amazon RDS for PostgreSQL with AWS Graviton5: Benchmarks</div>
   <div class="tags">AWS Database Blog · 云原生 / 性能工程 / 成本优化 · 约 8 分钟 · <span class="score">★3.7</span></div>
-  <p class="abstract"><b>摘要:</b>AWS发布Graviton5实例M9g的RDS PostgreSQL基准测试，相较前代在吞吐、延迟与价格性能比上均有可量化提升。对团队后续云实例选型与成本优化有直接参考价值，可作为硬件代际升级的决策锚点。适合在ramp up阶段更新云原生硬件视野。</p>
+  <p class="abstract"><b>摘要:</b>AWS发布Graviton5实例M9g的RDS PostgreSQL基准测试，相较前代在吞吐、延迟与价格性能比上均有可量化提升。 对团队后续云实例选型与成本优化有直接参考价值，可作为硬件代际升级的决策锚点。</p>
   <p class="action"><b>落地:</b>精读文中M9g与M7g/M8g对比数据，整理一页团队内部硬件选型备忘，标注适合迁移的workload特征。</p>
 </div>
 <h2 class="phil" id="phil">🏛 哲学与辩论</h2><div class="card">

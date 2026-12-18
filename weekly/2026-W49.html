@@ -73,7 +73,7 @@
 
 <h2 class="radar" id="radar">一、本周 AI4DB / DB4AI / 稳定性雷达</h2><div class="card">
   <p><b>1. PostgreSQL 19 WAIT FOR LSN：压测数据、调参与两个上游 Bug</b></p>
-  <p>Percona 博主公布 PostgreSQL 19 WAIT FOR LSN 压测数据、调参建议，并披露两个已报上游 Bug（晨报 12-04）。途虎 DBA 可直接对照配置表优化主从延迟边界，Bug 细节可作为团队 Runbook 中同步复制故障排查的已知问题锚点。落地动作：本周内将 WAIT FOR LSN 配置表与两个已知 Bug 写入团队 PostgreSQL 故障 Runbook，并在下次主从切换演练中验证会话级等待边界。</p>
+  <p>Percona 博主公布 PostgreSQL 19 WAIT FOR LSN 压测数据、调参建议，并披露两个已报上游 Bug（晨报 12-04）。 落地动作：本周内将 WAIT FOR LSN 配置表与两个已知 Bug 写入团队 PostgreSQL 故障 Runbook，并在下次主从切换演练中验证会话级等待边界。</p>
   <p class="judge">会话级一致性校验将成为异地容灾架构的默认范式，全局同步复制逐步退居后备。</p>
   <a class="link" href="https://www.percona.com/blog/stop-fighting-synchronous-replication-meet-wait-for-lsn-part-3-numbers-tuning-and-bugs/">Percona Blog Part 3</a>
 </div><div class="card">
@@ -88,13 +88,13 @@
   <a class="link" href="https://weaviate.io/blog/migrating-embeddings-in-place">Weaviate Blog</a>
 </div><div class="card">
   <p><b>4. Datasette Agent 与 datasette-llm：SQLite 的 AI 分析双件套</b></p>
-  <p>Simon Willison 发布 Datasette Agent，实现 SQLite 自然语言查询与图表生成；同步推出 datasette-llm 插件将 LLM CLI 集成至 Datasette（晨报 12-06）。这是轻量 AI4DB 的落地样本，途虎 DBA 可借鉴其提示工程与工具链设计，用于内部诊断平台的交互层升级。落地动作：用 Datasette Agent 在本地搭一个慢查询日志 SQLite 分析 Demo，评估其自然语言转 SQL 准确率是否达到内部工单交互层上线门槛。</p>
+  <p>Simon Willison 发布 Datasette Agent，实现 SQLite 自然语言查询与图表生成； 同步推出 datasette-llm 插件将 LLM CLI 集成至 Datasette（晨报 12-06）。 落地动作：用 Datasette Agent 在本地搭一个慢查询日志 SQLite 分析 Demo，评估其自然语言转 SQL 准确率是否达到内部工单交互层上线门槛。</p>
   <p class="judge">轻量级数据库专属 AI 助手将从通用 ChatBot 中分化出来，成为 DBeaver 式的新一代标配。</p>
   <a class="link" href="https://simonwillison.net/2026/Dec/5/datasette-agent/">Datasette Agent</a>
   <a class="link" href="https://simonwillison.net/2026/Dec/5/datasette-llm/">datasette-llm</a>
 </div><div class="card">
   <p><b>5. Redis 集群分片误导入错误 RDB 的修复实录</b></p>
-  <p>Percona 博客记录 Redis 集群节点启动时错误加载为单实例或其他分片准备的 RDB 文件，导致数据归属错乱的根因定位与修复路径（晨报 12-04）。途虎 DBA 可将此案例直接写入 Redis 故障 runbook，作为集群重启与迁移操作的强制检查清单。落地动作：在 Redis 集群重启 SOP 中增加一步 RDB 文件名校验，确认 cluster-nodes.conf 与待加载 RDB 的 shard 标记一致后再启动。</p>
+  <p>Percona 博客记录 Redis 集群节点启动时错误加载为单实例或其他分片准备的 RDB 文件，导致数据归属错乱的根因定位与修复路径（晨报 12-04）。 落地动作：在 Redis 集群重启 SOP 中增加一步 RDB 文件名校验，确认 cluster-nodes.conf 与待加载 RDB 的 shard 标记一致后再启动。</p>
   <p class="judge">Redis 集群的 RDB 校验将从事后排查前移至启动准入，避免跨分片数据污染。</p>
   <a class="link" href="https://www.percona.com/blog/fixing-redis-cluster-shard-importing-the-wrong-rdb/">Percona Blog</a>
 </div>

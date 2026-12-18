@@ -89,7 +89,7 @@
   <h3><a href="https://arxiv.org/abs/2609.12597">1. 隐形却致命:云 OLTP 数据库中内核 I/O 机制的大停顿</a></h3>
   <div class="orig">Invisible Yet Dominant: Big Stalls of Kernel I/O Mechanisms in Cloud OLTP Databases</div>
   <div class="tags">arXiv cs.DB · 论文/云数据库/稳定性 · 扫摘要 5 分钟(精读约 40) · <span class="score">★4.7</span></div>
-  <p class="abstract"><b>摘要:</b>arXiv 论文实测云块存储上的 OLTP 数据库：PostgreSQL、RocksDB 等把写回委托给内核 buffered I/O 会引发秒级「大停顿」，瓶颈在内核而非引擎，文中给出完整诊断路径。 你在途虎面对的正是云上 OLTP 的稳定性。这篇直接拆解 PostgreSQL、RocksDB 等在云块存储上把写回委托给内核 buffered I/O 所造成的"大停顿"——既有"瓶颈在内核而非引擎"的行业判断，也有可带回团队的诊断路径，云原生与稳定性双命中。</p>
+  <p class="abstract"><b>摘要:</b>arXiv 论文实测云块存储上的 OLTP 数据库：PostgreSQL、RocksDB 等把写回委托给内核 buffered I/O 会引发秒级「大停顿」，瓶颈在内核而非引擎，文中给出完整诊断路径。 这篇直接拆解 PostgreSQL、RocksDB 等在云块存储上把写回委托给内核 buffered I/O 所造成的"大停顿"——既有"瓶颈在内核而非引擎"的行业判断，也有可带回团队的诊断路径，云原生与稳定性双命中。</p>
   <p class="action"><b>落地:</b>把文中的诊断路径整理成一页「CPU 健康但吞吐掉」排查 runbook，在云库出现秒级抖动时对照执行。</p>
 </div>
 

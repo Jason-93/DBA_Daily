@@ -73,7 +73,7 @@
 
 <h2 class="radar" id="radar">一、本周 AI4DB / DB4AI / 稳定性雷达</h2><div class="card">
   <p><b>1. AI4DB自治运维：MCP与Agent Skills重构DBA调查workflow</b></p>
-  <p>支撑材料: AWS于11月13日发布通过Bedrock AgentCore Gateway将RDS诊断工具接入DevOps Agent的方案，以Lambda托管MCP工具并封装DBA团队调查方法实现告警自主排查；同日GitHub发布Agent Skills实践指南，提出将可复用工程任务封装为受版本控制的文件实现跨agent复用（晨报2026-11-13）。对途虎DBA而言，可将高频告警排查SOP编码为Skill，在团队内部建立可审计的AI辅助工作流。</p>
+  <p>支撑材料: AWS于11月13日发布通过Bedrock AgentCore Gateway将RDS诊断工具接入DevOps Agent的方案，以Lambda托管MCP工具并封装DBA团队调查方法实现告警自主排查； 同日GitHub发布Agent Skills实践指南，提出将可复用工程任务封装为受版本控制的文件实现跨agent复用（晨报2026-11-13）。</p>
   <p class="judge">DBA团队经验正从文档化走向可执行代码化，MCP+Skill或成为AI4DB落地的标准接口层。</p>
   <a class="link" href="https://aws.amazon.com/blogs/database/integrate-mcp-tools-agent-skills-and-aws-devops-agent-for-ai-driven-database-investigation/">AWS Database Blog - AI-driven database investigation using MCP</a>
   <a class="link" href="https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/">GitHub Blog - Build once, run on any agent</a>
@@ -84,7 +84,7 @@
   <a class="link" href="https://aws.amazon.com/blogs/database/offline-assessment-and-conversion-with-ai-agents-in-aws-dms/">AWS Database Blog - Offline assessment and conversion with AI agents</a>
 </div><div class="card">
   <p><b>3. 稳定性工程：Aurora MySQL虚拟索引ID溢出成为新的隐蔽容量边界</b></p>
-  <p>支撑材料: AWS于11月13日披露Aurora MySQL虚拟索引ID耗尽后，含虚拟列的CREATE INDEX将持续报错63955，且物理备份无法修复，需逻辑导出重建（晨报2026-11-14）。这是云原生MySQL隐蔽容量边界案例，可纳入团队Aurora巡检清单并设计自动化探测，对ramp up阶段的云原生稳定性治理有直接落地价值。</p>
+  <p>支撑材料: AWS于11月13日披露Aurora MySQL虚拟索引ID耗尽后，含虚拟列的CREATE INDEX将持续报错63955，且物理备份无法修复，需逻辑导出重建（晨报2026-11-14）。</p>
   <p class="judge">云原生托管数据库的抽象层下仍存在难以感知的硬边界，ID类耗尽风险将成为云DBA巡检的新重点。</p>
   <a class="link" href="https://aws.amazon.com/blogs/database/fix-amazon-aurora-mysql-error-63955-virtual-index-id-overflow/">AWS Database Blog - Fix Aurora MySQL error 63955</a>
 </div><div class="card">
@@ -95,7 +95,7 @@
   <a class="link" href="https://aws.amazon.com/blogs/database/improve-rds-proxy-multiplexing-for-postgresql-part-2-diagnose-and-monitor/">AWS Database Blog - RDS Proxy multiplexing Part 2</a>
 </div><div class="card">
   <p><b>5. DB4AI：TiDB内置向量搜索挑战独立向量数据库的一致性范式</b></p>
-  <p>支撑材料: PingCAP于11月10日解析TiDB内建向量搜索机制，让Embedding与业务数据共享同一存储层，避免RAG场景下业务表已更新但向量库仍返回旧上下文的延迟一致性问题（晨报2026-11-11）。对途虎DBA而言，这减少了额外同步链路，是评估向量底座时'一致性vs专用性能'的关键取舍点。</p>
+  <p>支撑材料: PingCAP于11月10日解析TiDB内建向量搜索机制，让Embedding与业务数据共享同一存储层，避免RAG场景下业务表已更新但向量库仍返回旧上下文的延迟一致性问题（晨报2026-11-11）。</p>
   <p class="judge">向量检索正从'专用外部索引'向'数据库原生能力'回流，一致性优势可能重塑RAG底座选型逻辑。</p>
   <a class="link" href="https://www.pingcap.com/blog/integrating-vector-search-into-tidb-for-ai-applications/">PingCAP Blog - How Vector Search Works Inside TiDB</a>
 </div>
@@ -118,8 +118,8 @@
   <p><b>SAIL：基于混合模型的自适应索引学习（扩展版）(arXiv:2611.13856)</b></p>
   <a class="link" href="https://arxiv.org/abs/2611.13856">arxiv.org/abs/2611.13856</a>
   <p>arXiv 2026, 五维评分 4.4/5（AI4DB前沿+高深度+可评估落地）</p>
-  <p><b>导读：</b>SAIL提出混合模型（局部精确+全局学习型）自适应索引，根据数据分布动态选择节点结构，在多种负载下保持低延迟与低空间占用。这代表了学习型索引在工业落地路径上的重要演进：不再追求端到端替换B+树，而是采用'精确局部+学习型全局'的混合架构以兼顾最坏情况性能与平均性能。对处于ramp up期的资深DBA，本文提供了评估AI4DB索引技术成熟度的新标尺，亦可作为团队内部判断何时引入学习型索引替代传统结构的决策锚点。</p>
-  <p><b>怎么读：</b>精读第3节混合模型设计与第5节实验对比，将SAIL与途虎当前MySQL/PostgreSQL索引现状做一页备忘，列出可引入学习型索引的边界条件与风险点。</p>
+  <p><b>导读：</b>SAIL提出混合模型（局部精确+全局学习型）自适应索引，根据数据分布动态选择节点结构，在多种负载下保持低延迟与低空间占用。 这代表了学习型索引在工业落地路径上的重要演进：不再追求端到端替换B+树，而是采用'精确局部+学习型全局'的混合架构以兼顾最坏情况性能与平均性能。</p>
+  <p><b>怎么读：</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div>
 <h2 id="feedback">四、反馈回顾</h2><div class="note">本周feedback.md未收到新反馈，五维权重保持相关度35%、深度25%、可操作性20%、信源10%、时效与新颖10%不变。若你对某条雷达的落地深度或辩题方向有具体需求，欢迎写入feedback.md，下周将据此调整选题权重与摘要侧重。</div>
 

@@ -74,32 +74,32 @@
   <h3><a href="https://www.percona.com/blog/how-to-extract-data-from-innodb-myisam-and-myrocks-files-without-a-running-server/">1. 无需运行服务器即可从 InnoDB、MyISAM 和 MyRocks 文件中提取数据</a></h3>
   <div class="orig">How to Extract Data from InnoDB, MyISAM, and MyRocks Files Without a Running Server</div>
   <div class="tags">Percona Blog · MySQL / 数据恢复 / SRE · 约 8 分钟 · <span class="score">★4.3</span></div>
-  <p class="abstract"><b>摘要:</b>Percona发布离线数据提取工具，支持直接从MySQL/MariaDB数据文件中恢复表结构与内容，绕过实例启动失败场景。对途虎DBA团队而言，可将此方案纳入灾难恢复runbook，作为标准备份失效时的兜底手段，同时补充9年老兵在稳定性工程上的工具箱深度。</p>
-  <p class="action"><b>落地:</b>评估percona工具在途虎MySQL实例上的兼容性，制定一份「实例无法启动时的离线提取SOP」并同步值班手册。</p>
+  <p class="abstract"><b>摘要:</b>Percona发布离线数据提取工具，支持直接从MySQL/MariaDB数据文件中恢复表结构与内容，绕过实例启动失败场景。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div><div class="card">
   <h3><a href="https://www.percona.com/blog/why-you-should-stop-using-arbiters-in-mongodb/">2. 为何应在 MongoDB 中停用仲裁节点</a></h3>
   <div class="orig">Why you should stop using ARBITERS in MongoDB</div>
   <div class="tags">Percona Blog · MongoDB / 高可用 / 分布式数据库 · 约 6 分钟 · <span class="score">★3.6</span></div>
-  <p class="abstract"><b>摘要:</b>Percona基于真实案例分析指出，MongoDB仲裁节点在现代部署中已弊大于利，可能引发脑裂与一致性风险。对读者而言，这是分布式高可用设计中的真实两难案例，可直接评估途虎现有MongoDB架构，也为辩论中「技术债与稳定性」议题提供具体切口。</p>
-  <p class="action"><b>落地:</b>梳理途虎现存MongoDB集群的仲裁节点配置，在下次架构评审中提出替换为数据节点的迁移方案。</p>
+  <p class="abstract"><b>摘要:</b>Percona基于真实案例分析指出，MongoDB仲裁节点在现代部署中已弊大于利，可能引发脑裂与一致性风险。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div><div class="card">
   <h3><a href="https://simonwillison.net/2026/Oct/28/github-octoverse-2026/">3. GitHub Octoverse 2026：开发者与智能体共筑代码新高</a></h3>
   <div class="orig">GitHub Octoverse 2026</div>
   <div class="tags">Simon Willison's Weblog · AI工具链 / Agent / 开发者生态 · 约 5 分钟 · <span class="score">★3.5</span></div>
-  <p class="abstract"><b>摘要:</b>GitHub年度报告显示，2026年代码提交与推送量创历史新高，agentic engineering已成为主流开发模式。对处于ramp up期的资深DBA而言，此数据是判断AI工具链渗透速度的锚点，可据此决定团队内部AI辅助诊断与自动化脚本投入的优先级，避免技术视野盲区。</p>
+  <p class="abstract"><b>摘要:</b>GitHub年度报告显示，2026年代码提交与推送量创历史新高，agentic engineering已成为主流开发模式。</p>
   <p class="action"><b>落地:</b>提取报告中agent使用增速数据，写一页「AI4DB团队采纳节奏」备忘，供下周技术规划会引用。</p>
 </div><div class="card">
   <h3><a href="https://simonwillison.net/2026/Oct/28/vibe-game-development/">4. Vibe 游戏开发的十月拐点</a></h3>
   <div class="orig">The October inflection point for vibe game development</div>
   <div class="tags">Simon Willison's Weblog · Vibe Coding / AI工具链 · 约 6 分钟 · <span class="score">★3.5</span></div>
-  <p class="abstract"><b>摘要:</b>作者指出2026年10月vibe coding在游戏开发领域跨越可靠性临界点，标志着非传统程序员也能通过自然语言驱动完整项目交付。对关注vibe coding/AI工具链的读者，这是判断「提示工程即编程」趋势的关键信号，可用于评估途虎内部低代码自动化运维工具的可行性。</p>
-  <p class="action"><b>落地:</b>选取一个途虎内部低优先级的DBA小工具（如慢查询可视化），用cursor/windsurf在30分钟内尝试vibe coding重写并记录卡点。</p>
+  <p class="abstract"><b>摘要:</b>作者指出2026年10月vibe coding在游戏开发领域跨越可靠性临界点，标志着非传统程序员也能通过自然语言驱动完整项目交付。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div><div class="card">
   <h3><a href="https://www.elastic.co/blog/forrester-wave-aiops-platforms-2026">5. Elastic 获评 Forrester AIOps 平台 Wave 强劲表现者</a></h3>
   <div class="orig">Elastic is a Strong Performer in The Forrester Wave™ for AIOps Platforms, Q4 2026</div>
   <div class="tags">Elastic Blog · AIOps / 可观测 / SRE · 约 6 分钟 · <span class="score">★3.4</span></div>
   <p class="abstract"><b>摘要:</b>Elastic在Forrester Q4 AIOps平台评测中获Strong Performer评级，其基于完整上下文、可解释证据与学习能力的AI运维方案被重点提及。对负责稳定性工程的DBA而言，可作为评估现有可观测平台AI能力的对标参照，也可用于推动团队AIOps升级时的选型论证。</p>
-  <p class="action"><b>落地:</b>下载Forrester报告全文，精读Elastic在根因分析与证据链展示部分的评分，对比途虎现有监控体系差距。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div>
 
 <footer>

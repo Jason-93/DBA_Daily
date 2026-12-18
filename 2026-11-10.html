@@ -74,20 +74,20 @@
   <h3><a href="https://arxiv.org/abs/2611.09065">1. MongoBench：LLM 能否理解 MongoDB 查询的语义与影响？</a></h3>
   <div class="orig">MongoBench: Do LLMs Know What a MongoDB Query Will Do?</div>
   <div class="tags">arXiv cs.DB · AI4DB / Text2SQL · 约 8 分钟 · <span class="score">★4.6</span></div>
-  <p class="abstract"><b>摘要:</b>论文构建 MongoBench 基准，评估 LLM Agent 对 MongoDB 查询的语义理解能力，发现现有模型在预测查询副作用与结果集规模上存在显著盲区。这为途虎评估自治数据库 Agent 可靠性提供可量化标尺，建议作为内部引入 LLM4DB 工具前的准入测试参考。</p>
-  <p class="action"><b>落地:</b>下载论文并复现其评估框架，选取途虎生产 MongoDB 慢查询样本做一次内部 pilot 测试。</p>
+  <p class="abstract"><b>摘要:</b>论文构建 MongoBench 基准，评估 LLM Agent 对 MongoDB 查询的语义理解能力，发现现有模型在预测查询副作用与结果集规模上存在显著盲区。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div><div class="card">
   <h3><a href="https://arxiv.org/abs/2512.22838">2. 超越重叠：面向十亿级外存向量搜索的分层图抽象</a></h3>
   <div class="orig">Beyond Overlap: Hierarchical Graph Abstraction for Out-of-Core Vector Search</div>
   <div class="tags">arXiv cs.DB · 向量检索 / DB4AI · 约 8 分钟 · <span class="score">★4.6</span></div>
-  <p class="abstract"><b>摘要:</b>论文提出分层图抽象方法，将十亿规模 ANNS 转化为外存问题，通过减少 SSD 访问与 DRAM-SSD 数据搬移显著提升召回率。对正在搭建或选型向量数据库的途虎团队，该工作提供了超大规模向量索引无法全内存容纳时的工程决策锚点。</p>
+  <p class="abstract"><b>摘要:</b>论文提出分层图抽象方法，将十亿规模 ANNS 转化为外存问题，通过减少 SSD 访问与 DRAM-SSD 数据搬移显著提升召回率。</p>
   <p class="action"><b>落地:</b>精读实验部分关于 DRAM/SSD 混合部署的参数设定，输出一份向量库容量规划速查表。</p>
 </div><div class="card">
   <h3><a href="https://www.percona.com/blog/beyond-the-version-bump-running-postgresql-major-upgrades-in-percona-operator-for-postgresql/">3. 在 Percona Operator 中执行 PostgreSQL 大版本升级：超越版本号变更</a></h3>
   <div class="orig">Beyond the Version Bump: Running PostgreSQL Major Upgrades in Percona Operator for PostgreSQL</div>
   <div class="tags">Percona Blog · 云原生 / PostgreSQL · 约 8 分钟 · <span class="score">★4.5</span></div>
-  <p class="abstract"><b>摘要:</b>文章详述在 K8s 环境中通过 Percona Operator 完成 PostgreSQL 大版本升级的两种路径——手动 Dump/Restore 与逻辑复制，并对比各自在途虎类互联网业务场景下的停机窗口与数据一致性风险。对 ramp up 阶段 DBA 而言，这是可直接写入团队 runbook 的云原生升级操作手册。</p>
-  <p class="action"><b>落地:</b>精读「逻辑复制方案」章节并评估是否可纳入途虎 PostgreSQL 集群的升级 runbook。</p>
+  <p class="abstract"><b>摘要:</b>可结合原文的公开案例与实验方法，评估这项技术的适用条件。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div><div class="card">
   <h3><a href="https://arxiv.org/abs/2611.09040">4. MV-IVF：基于多向量聚类的多向量检索方法</a></h3>
   <div class="orig">MV-IVF: Multi-Vector Retrieval via Multi-Vector Clustering</div>
@@ -98,14 +98,14 @@
   <h3><a href="https://arxiv.org/abs/2607.00768">5. RACORN：极端选择性下的谓词无关鲁棒过滤向量搜索</a></h3>
   <div class="orig">RACORN: Robust Predicate-Agnostic Filtered Vector Search under Extreme Selectivity</div>
   <div class="tags">arXiv cs.DB · 向量检索 / DB4AI · 约 8 分钟 · <span class="score">★4.2</span></div>
-  <p class="abstract"><b>摘要:</b>RACORN 针对高选择性过滤向量搜索提出谓词无关的 HNSW 改进策略，避免为每种过滤条件重建索引。这直接回应了途虎在混合检索场景中「标签过滤+向量相似度」共存的性能瓶颈，可作为向量化业务索引选型的技术依据。</p>
-  <p class="action"><b>落地:</b>提取 RACORN 与基础 HNSW 的召回-延迟对比数据，更新途虎向量检索中间件的选型评估矩阵。</p>
+  <p class="abstract"><b>摘要:</b>RACORN 针对高选择性过滤向量搜索提出谓词无关的 HNSW 改进策略，避免为每种过滤条件重建索引。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div><div class="card">
   <h3><a href="https://aws.amazon.com/blogs/database/topsteps-migration-journey-self-managed-redis-oss-to-amazon-elasticache-for-valkey/">6. Topstep 从自托管 Redis OSS 迁移至 Amazon ElastiCache for Valkey 的实践</a></h3>
   <div class="orig">Topstep’s migration journey: Self-managed Redis OSS to Amazon ElastiCache for Valkey</div>
   <div class="tags">AWS Database Blog · 云原生 / Redis · 约 8 分钟 · <span class="score">★4.0</span></div>
-  <p class="abstract"><b>摘要:</b>Topstep 借助 RedisShake 与一次 Route 53 DNS 切换，在数秒内完成 5300 万 Key 的蓝绿割接，无需改动应用代码即可切入多 AZ 托管 Valkey 集群。该案例提供了零停机电缓存迁移的标准范式，可为途虎内部 Redis/Valkey 集群的托管化改造提供可直接复用的网络切换与数据校验 checklist。</p>
-  <p class="action"><b>落地:</b>提取文中 DNS 切换与 TLS 配置要点，写入途虎缓存中间件迁移的一页备忘。</p>
+  <p class="abstract"><b>摘要:</b>Topstep 借助 RedisShake 与一次 Route 53 DNS 切换，在数秒内完成 5300 万 Key 的蓝绿割接，无需改动应用代码即可切入多 AZ 托管 Valkey 集群。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div>
 
 <footer>

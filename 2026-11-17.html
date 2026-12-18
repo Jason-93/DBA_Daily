@@ -87,7 +87,7 @@
   <div class="orig">LuthorSQL: A One-Pass Text-to-SQL Model as System 1 for a Slower LLM Agent</div>
   <div class="tags">arXiv cs.DB · AI4DB / Text2SQL · 约 8 分钟 · <span class="score">★4.2</span></div>
   <p class="abstract"><b>摘要:</b>论文以本地小模型作System 1快速生成SQL，仅必要时调用云端大模型System 2复核，显著降低延迟与API成本。为团队提供“边缘轻量模型+云端重模型”的分层架构样本，兼顾数据安全与查询准确率。</p>
-  <p class="action"><b>落地:</b>复现论文中Latency-Accuracy trade-off实验，测算途虎内部SQL生成场景用7B本地模型替代API调用的成本边界。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div><div class="card">
   <h3><a href="https://arxiv.org/abs/2606.07923">4. 面向语义谓词的学习型查询优化器Larch</a></h3>
   <div class="orig">Larch: Learned Query Optimization for Semantic Predicates</div>
@@ -99,13 +99,13 @@
   <div class="orig">Samyama: A Unified Graph-Vector Database with In-Database Optimization, Agentic Enrichment, and Hardware Acceleration</div>
   <div class="tags">arXiv cs.DB · DB4AI / 向量数据库 · 约 8 分钟 · <span class="score">★4.1</span></div>
   <p class="abstract"><b>摘要:</b>Samyama基于RocksDB统一图数据库、向量存储与分析引擎，消除ETL并支持RAG的混合检索与硬件加速。可作为团队评估RAG底座选型时的“多模态统一引擎”参照，减少为图、向量、OLAP分别维护存储的复杂度。</p>
-  <p class="action"><b>落地:</b>下载论文源码或关注其Rust存储层实现，评估Samyama的混合索引是否适合途虎知识库RAG的向量+关系联合查询场景。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div><div class="card">
   <h3><a href="https://aws.amazon.com/blogs/database/postgresql-large-objects-best-practices-for-amazon-aurora-and-rds/">6. Amazon Aurora与RDS PostgreSQL大对象最佳实践</a></h3>
   <div class="orig">PostgreSQL large objects: Best practices for Amazon Aurora and RDS</div>
   <div class="tags">AWS Database Blog · 稳定性工程 / PostgreSQL · 约 8 分钟 · <span class="score">★4.2</span></div>
   <p class="abstract"><b>摘要:</b>AWS博客详解Aurora/RDS PostgreSQL大对象的OID泄漏、孤儿对象监控及vacuumlo安全操作等最佳实践。直接对应生产环境稳定性治理，提供可落地的监控脚本与触发器配置，防止OID耗尽导致故障。</p>
-  <p class="action"><b>落地:</b>将文中监控孤儿大对象的SQL和lo_manage触发器模板抄入途虎PostgreSQL运维runbook，本周内在非核心实例验证。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div>
 <h2 class="phil" id="phil">🏛 哲学与辩论</h2><div class="card">
   <h3><a href="https://psyche.co/videos/the-trade-offs-of-life-in-a-remote-off-the-grid-island-community">7. 逆流而居：孤岛离网生活的真实权衡</a></h3>

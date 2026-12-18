@@ -74,13 +74,13 @@
   <h3><a href="https://simonwillison.net/2026/Dec/14/sqlite-utils/">1. sqlite-utils 4.4 发布：Schema 重构支持 before_swap 回调</a></h3>
   <div class="orig">sqlite-utils 4.4</div>
   <div class="tags">Simon Willison's Weblog · SQLite / Schema变更 / AI辅助开发 · 约 6 分钟 · <span class="score">★3.7</span></div>
-  <p class="abstract"><b>摘要:</b>sqlite-utils 4.4 新增 table.transform() 与 table.extract() 的 before_swap 回调，允许在替换原表前检查或修改新表；该功能由 GPT-6.3 Astra 建议实现。对途虎 DBA 而言，这是轻量级 SQLite Schema 变更的安全阀，可借鉴其「AI 辅助设计+人工审计」模式带回团队，降低脚本变更风险。</p>
+  <p class="abstract"><b>摘要:</b>sqlite-utils 4.4 新增 table.transform() 与 table.extract() 的 before_swap 回调，允许在替换原表前检查或修改新表； 该功能由 GPT-6.3 Astra 建议实现。</p>
   <p class="action"><b>落地:</b>在测试环境升级 sqlite-utils 4.4，试用 extract columns 与 before_swap 回调，评估是否可纳入本地 SQLite 测试流水线。</p>
 </div><div class="card">
   <h3><a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/">2. GitHub Copilot Fusion 在编码代理任务中节能 41% 的技术解析</a></h3>
   <div class="orig">How GitHub Copilot Fusion can save energy on coding agent tasks</div>
   <div class="tags">GitHub Blog · AI工具链 / Copilot / 能效优化 · 约 8 分钟 · <span class="score">★3.5</span></div>
-  <p class="abstract"><b>摘要:</b>GitHub 与微软 AI for Good Lab 联合分析显示，Copilot Fusion 在 Terminal-Bench 4.1 上每尝试能耗比亚军低约 41%。对处于 ramp up 阶段的 DBA 而言，这提供了 AI 编码代理选型的能耗评估维度，可在团队引入 AI 辅助写 SQL/诊断脚本时作为成本锚点。</p>
+  <p class="abstract"><b>摘要:</b>GitHub 与微软 AI for Good Lab 联合分析显示，Copilot Fusion 在 Terminal-Bench 4.1 上每尝试能耗比亚军低约 41%。</p>
   <p class="action"><b>落地:</b>将 Terminal-Bench 4.1 的能耗评估方法抄入团队 AI 工具选型备忘，作为后续采购 Copilot 或同类代理的对比基线。</p>
 </div>
 <h2 class="phil" id="phil">🏛 哲学与辩论</h2><div class="card">
@@ -88,7 +88,7 @@
   <div class="orig">Structural limits</div>
   <div class="tags">Aeon · AI批判 / 科学哲学 / 认识论 · 约 10 分钟 · <span class="score">★3.5</span></div>
   <p class="abstract"><b>摘要:</b>文章指出 AlphaFold 虽能预测蛋白质结构，却未解释折叠因果机制，AI 作为科学工具的上限在于「预测≠理解」。对深耕 AI4DB 的 DBA 而言，这是关键警示：自治调优与 Text2SQL 的「黑箱成功」不能替代对内核机制的掌握，可作为团队技术判断的哲学锚点。</p>
-  <p class="action"><b>落地:</b>将「预测与理解的鸿沟」作为组会分享素材，讨论当前 AI 诊断/调优工具在途虎场景下的可解释性底线。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div>
 
 <footer>

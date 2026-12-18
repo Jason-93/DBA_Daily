@@ -74,19 +74,19 @@
   <h3><a href="https://arxiv.org/abs/2611.07339">1. DiagDBench：面向交互式数据库诊断与异常修复的智能体LLM评估基准</a></h3>
   <div class="orig">DiagDBench: Evaluating Agentic LLMs on Interactive Database Diagnosis and Anomaly Remediation</div>
   <div class="tags">arXiv cs.DB · AI4DB / 自治数据库 · 约 15 分钟 · <span class="score">★4.5</span></div>
-  <p class="abstract"><b>摘要:</b>构建交互式数据库诊断基准DiagDBench，评估Agentic LLM在真实异常修复中的能力。对途虎DBA而言，这是验证团队内部LLM运维agent效果的标尺，可直接作为选型与迭代锚点。</p>
+  <p class="abstract"><b>摘要:</b>构建交互式数据库诊断基准DiagDBench，评估Agentic LLM在真实异常修复中的能力。</p>
   <p class="action"><b>落地:</b>下载论文并提取评估维度，为团队正在评估的数据库智能诊断工具设计POC验收清单。</p>
 </div><div class="card">
   <h3><a href="https://arxiv.org/abs/2611.07579">2. 动态向量数据库中近似最近邻搜索的逐查询召回率保证</a></h3>
   <div class="orig">Per-Query Recall Guarantees for Approximate Nearest Neighbor Search in Dynamic Vector Databases</div>
   <div class="tags">arXiv cs.DB · DB4AI / 向量数据库 · 约 12 分钟 · <span class="score">★4.2</span></div>
-  <p class="abstract"><b>摘要:</b>提出动态向量数据库中近似最近邻搜索的逐查询召回率保证机制，解决ANN索引仅优化平均召回导致的下游算子错误。为途虎RAG底座选型提供理论依据，避免向量召回波动引发的检索增强幻觉。</p>
+  <p class="abstract"><b>摘要:</b>提出动态向量数据库中近似最近邻搜索的逐查询召回率保证机制，解决ANN索引仅优化平均召回导致的下游算子错误。</p>
   <p class="action"><b>落地:</b>将论文中召回率方差测量方法抄入团队向量数据库runbook，作为Milvus/PGVector索引调优的验收指标之一。</p>
 </div><div class="card">
   <h3><a href="https://arxiv.org/abs/2606.00734">3. EMA：支持通用属性过滤与动态更新的近似最近邻搜索</a></h3>
   <div class="orig">EMA: Approximate Nearest Neighbor Search with General Attribute Filtering and Dynamic Updates</div>
   <div class="tags">arXiv cs.DB · DB4AI / 混合检索 · 约 10 分钟 · <span class="score">★4.1</span></div>
-  <p class="abstract"><b>摘要:</b>支持通用属性过滤与动态更新的近似最近邻搜索框架EMA，面向RAG与LLM Agent记忆场景。弥补现有向量索引在属性约束和实时更新上的短板，对途虎构建混合检索管线具有直接参考价值。</p>
+  <p class="abstract"><b>摘要:</b>支持通用属性过滤与动态更新的近似最近邻搜索框架EMA，面向RAG与LLM Agent记忆场景。</p>
   <p class="action"><b>落地:</b>精读算法3与实验部分，评估EMA是否适合接入团队现有RAG链路以替换静态向量索引。</p>
 </div><div class="card">
   <h3><a href="https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/">4. 超越代码生成：开发者Agentic工程实践指南</a></h3>
@@ -98,14 +98,14 @@
   <h3><a href="https://arxiv.org/abs/2611.06952">5. 递归测试与Vibe调试：对Google AI Studio生成的Vibe编码数据库应用的研究</a></h3>
   <div class="orig">Recursively Testing and Vibe Debugging a Google AI Studio Generated Vibe-Coded Database Software Application</div>
   <div class="tags">arXiv cs.DB · vibe coding / AI工具链 · 约 10 分钟 · <span class="score">★3.7</span></div>
-  <p class="abstract"><b>摘要:</b>扩展vibe coding定义至非英语与泛开发者群体，提出vibe debugging及完备最优算法。对处于ramp up期的DBA具有启发：可将自然语言需求直接转化为数据库运维工具原型，降低内部工具开发门槛。</p>
+  <p class="abstract"><b>摘要:</b>扩展vibe coding定义至非英语与泛开发者群体，提出vibe debugging及完备最优算法。</p>
   <p class="action"><b>落地:</b>用Google AI Studio复现文中数据库应用生成流程，记录从自然语言描述到可运行SQL诊断工具的prompt链并入库。</p>
 </div><div class="card">
   <h3><a href="https://www.tigerdata.com/blog/need-separate-time-series-database">6. 时序即Postgres：不拆分架构的收益与代价</a></h3>
   <div class="orig">Time-Series Is Just Postgres: What You Get When You Don't Split the Architecture</div>
   <div class="tags">Timescale Blog · 云原生数据库 / 架构选型 · 约 6 分钟 · <span class="score">★3.5</span></div>
-  <p class="abstract"><b>摘要:</b>TimescaleDB论证时序数据无需拆分独立架构，基于Postgres的单一引擎即可承载。为途虎DBA在技术视野上提供反共识锚点，评估车辆Telemetry与订单时序数据是否必须引入专用时序库。</p>
-  <p class="action"><b>落地:</b>基于文中对比维度，输出一页途虎现有Postgres集群支撑时序场景的gap分析并同步架构组。</p>
+  <p class="abstract"><b>摘要:</b>TimescaleDB论证时序数据无需拆分独立架构，基于Postgres的单一引擎即可承载。</p>
+  <p class="action"><b>落地:</b>在隔离测试环境用合成数据复现文中的关键做法，记录结果、适用条件与限制。</p>
 </div>
 <h2 class="sci" id="sci">🔬 科学</h2><div class="card">
   <h3><a href="https://www.quantamagazine.org/a-strange-quantum-theorem-has-killed-einsteins-reality-20261106/">7. 一项奇异的量子定理摧毁了爱因斯坦的实在论</a></h3>

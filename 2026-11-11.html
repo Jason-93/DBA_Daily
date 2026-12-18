@@ -74,19 +74,19 @@
   <h3><a href="https://www.percona.com/blog/heavy-mysql-reports-in-seconds-open-source-htap-with-dbtrail-and-percona-server-for-mysql/">1. 秒级完成 MySQL 复杂报表：DBTrail 与 Percona Server 开源 HTAP 实践（Part 2）</a></h3>
   <div class="orig">Heavy MySQL Reports in Seconds: Open Source HTAP with DBTrail and Percona Server for MySQL</div>
   <div class="tags">Percona Blog · HTAP / MySQL / DuckDB / 报表优化 · 约 8 分钟 · <span class="score">★4.2</span></div>
-  <p class="abstract"><b>摘要:</b>Percona 开源方案 DBTrail 将 MySQL 数据实时同步至 DuckDB 分析引擎，应用层无感知即可秒级完成复杂聚合报表。对途虎 DBA 而言，这是不引入分库分表即可缓解线上分析负载的具体路径，适合评估现有 MySQL 集群只读报表场景。</p>
+  <p class="abstract"><b>摘要:</b>Percona 开源方案 DBTrail 将 MySQL 数据实时同步至 DuckDB 分析引擎，应用层无感知即可秒级完成复杂聚合报表。</p>
   <p class="action"><b>落地:</b>在测试环境搭建 DBTrail + Percona Server 8.0 PoC，对比线上慢查询在 HTAP 副本上的执行耗时与一致性延迟，输出一页可行性备忘。</p>
 </div><div class="card">
   <h3><a href="https://www.pingcap.com/blog/integrating-vector-search-into-tidb-for-ai-applications/">2. TiDB 内置向量搜索机制解析：面向 RAG 的实时一致性方案</a></h3>
   <div class="orig">How Vector Search Works Inside TiDB for AI Applications</div>
   <div class="tags">PingCAP Blog · DB4AI / 向量数据库 / TiDB / RAG · 约 8 分钟 · <span class="score">★4.4</span></div>
-  <p class="abstract"><b>摘要:</b>TiDB 内建向量搜索让 Embedding 与业务数据共享同一存储层，避免 RAG 场景下业务表已更新但向量库仍返回旧上下文的延迟一致性问题。对途虎 DBA 而言，这减少了额外同步链路，是评估向量底座时“一致性 vs 专用性能”的关键取舍点。</p>
+  <p class="abstract"><b>摘要:</b>TiDB 内建向量搜索让 Embedding 与业务数据共享同一存储层，避免 RAG 场景下业务表已更新但向量库仍返回旧上下文的延迟一致性问题。</p>
   <p class="action"><b>落地:</b>精读文中一致性实现章节，整理 TiDB 向量索引与在线业务表的原子更新机制，写入团队“AI 应用数据库选型”决策备忘录。</p>
 </div><div class="card">
   <h3><a href="https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/">3. 提示词中的代码所有权声明显著影响 Claude Fable 5.2 的生成行为</a></h3>
   <div class="orig">Quoting Prompting Claude Fable 5.2</div>
   <div class="tags">Simon Willison's Weblog · AI 工具链 / Vibe Coding / Prompt 工程 · 约 8 分钟 · <span class="score">★3.5</span></div>
-  <p class="abstract"><b>摘要:</b>Anthropic 测试表明，Claude Fable 5.2 对提示中的代码所有权声明高度敏感：未声明时倾向堆叠新代码而非重构旧结构。对途虎 DBA 而言，在用 AI 辅助编写运维脚本或 schema 变更时，前置“这是我的代码库，请优化现有结构”可显著提升生成质量。</p>
+  <p class="abstract"><b>摘要:</b>Anthropic 测试表明，Claude Fable 5.2 对提示中的代码所有权声明高度敏感：未声明时倾向堆叠新代码而非重构旧结构。</p>
   <p class="action"><b>落地:</b>在团队 AI 编码规范 runbook 中新增一条 prompt 模板：“This is my codebase. Refactor and optimize existing structure instead of adding redundant code.”，要求全员使用 Claude Fable 5.2 时前置该声明。</p>
 </div>
 <h2 class="phil" id="phil">🏛 哲学与辩论</h2><div class="card">
